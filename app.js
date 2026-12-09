@@ -9,6 +9,11 @@ const WISHES = [
     description: "straede vest women · Größe S · cloud grey",
     url: "https://straede.cc/products/fahrradweste-damen-vest-women?variant=45516477628683",
   },
+  {
+    name: "Armband Apple Watch",
+    description: "38mm/40mm/41mm/42mm · 06-Terrakotta",
+    url: "https://www.amazon.de/dp/B0DT924D3G/?ref_=list_c_wl_ys_dp_ii&th=1",
+  },
 ];
 
 const wishList = document.querySelector("#wish-list");
